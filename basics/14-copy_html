@@ -1,2 +1,2 @@
 #!/bin/bash
-cp -uv "$SOURCE_DIR"/*.html "$DEST_DIR"
+cp -uv "basics"/*.html "holbertonschool-shell"
