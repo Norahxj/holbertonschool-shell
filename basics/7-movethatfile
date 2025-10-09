@@ -1,2 +1,4 @@
 #!/bin/bash
-pwd
+mkdir -p /tmp/my_first_directory
+touch /tmp/betty
+mv /tmp/betty /tmp/my_first_directory/
